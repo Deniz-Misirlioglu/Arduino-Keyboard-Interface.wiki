@@ -1,6 +1,9 @@
 # Arduino-Keyboard-Interface
 
 This project was created to interface a PS/2 keyboard with an Arduino. With this library, users are able to connect a PS/2 keyboard to an Arduino Microcontroller and obtain the value at each individual key press. The PS/2 keyboard consists of a 4 pin layout {GND, 5V, Clock, Data}. When a key is pressed and released, reading 11 bits from the data pin determines which specific key was pressed. In this library, the value for all basic keys on a keyboard where mapped to a char value.
+<p align="center">
+<a href="https://ibb.co/QrkTtJR"><img src="https://i.ibb.co/t8zvFHt/Screenshot-2024-03-10-152415.png" width="500" height="350" /></a></p>  
+The figure above shows the 11 bits transmitted from the keyboard on each keypress.
 
 ## **Specifics**
 In this project a DELL PS/2 US 104-Key was used to interface with.  
@@ -80,3 +83,11 @@ The ternary is used with the shiftIsActive flag to determine if the key was pres
 return character;
 ```
 
+## Video Demo
+In this video I demo the keyboard and show the serial monitor updating while pressing the keyboard <a href = "https://www.youtube.com/watch?v=Ci08scnp2Ew"> Link </a>
+
+## Sources
+Here are some of the sources I used in this project and would recommend taking a look at them for deeper understanding.
+
+<a href = "https://www.youtube.com/watch?v=waeLQvtQZoU"> Source 1</a>  
+<a href = "https://www.youtube.com/watch?v=Bv_zbPUtAuQ"> Source 2</a>
