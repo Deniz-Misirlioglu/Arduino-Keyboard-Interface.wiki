@@ -87,7 +87,8 @@ return character;
 In this video I demo the keyboard and show the serial monitor updating while pressing the keyboard <a href = "https://www.youtube.com/watch?v=Ci08scnp2Ew"> Link </a>
 
 ## Sources
-Here are some of the sources I used in this project and would recommend taking a look at them for deeper understanding.
+Here are some of the sources I used in this project and would recommend taking a look at them for deeper understanding.  
 
-<a href = "https://www.youtube.com/watch?v=waeLQvtQZoU"> Source 1</a>  
-<a href = "https://www.youtube.com/watch?v=Bv_zbPUtAuQ"> Source 2</a>
+https://www-ug.eecg.toronto.edu/msl/nios_devices/datasheets/PS2%20Keyboard%20Protocol.htm
+<a href = "https://www.youtube.com/watch?v=waeLQvtQZoU"> [Easy Arduino PS/2 Keyboard Read Out](https://www.youtube.com/watch?v=waeLQvtQZoU)</a>  
+<a href = "https://www.youtube.com/watch?v=Bv_zbPUtAuQ"> [How to Connect a PC Keyboard to an Arduino?](https://www.youtube.com/watch?v=Bv_zbPUtAuQ)</a>
