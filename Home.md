@@ -89,6 +89,8 @@ In this video I demo the keyboard and show the serial monitor updating while pre
 ## Sources
 Here are some of the sources I used in this project and would recommend taking a look at them for deeper understanding.  
 
-https://www-ug.eecg.toronto.edu/msl/nios_devices/datasheets/PS2%20Keyboard%20Protocol.htm
-<a href = "https://www.youtube.com/watch?v=waeLQvtQZoU"> [Easy Arduino PS/2 Keyboard Read Out](https://www.youtube.com/watch?v=waeLQvtQZoU)</a>  
-<a href = "https://www.youtube.com/watch?v=Bv_zbPUtAuQ"> [How to Connect a PC Keyboard to an Arduino?](https://www.youtube.com/watch?v=Bv_zbPUtAuQ)</a>
+* https://www-ug.eecg.toronto.edu/msl/nios_devices/datasheets/PS2%20Keyboard%20Protocol.htm  
+  
+* <a href = "https://www.youtube.com/watch?v=waeLQvtQZoU"> [Easy Arduino PS/2 Keyboard Read Out](https://www.youtube.com/watch?v=waeLQvtQZoU)</a>  
+  
+* <a href = "https://www.youtube.com/watch?v=Bv_zbPUtAuQ"> [How to Connect a PC Keyboard to an Arduino?](https://www.youtube.com/watch?v=Bv_zbPUtAuQ)</a>
