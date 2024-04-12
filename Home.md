@@ -4,11 +4,17 @@ This project was created to interface a PS/2 keyboard with an Arduino. With this
 
 ## **Specifics**
 In this project a DELL PS/2 US 104-Key was used to interface with.  
-**NOTE** Using a different PS/2 keyboard might produce different values from this one.  
-<img src="https://i.ebayimg.com/images/g/j7oAAOSwDNdV3M7-/s-l1200.webp" alt="drawing" style="height:50px;"/>
+**NOTE** Using a different PS/2 keyboard might produce different values on the arduino from this one.  
+<p align="center">
+<img src="https://i.ebayimg.com/images/g/j7oAAOSwDNdV3M7-/s-l1200.webp" alt="drawing" width="500" height="350"/>
+</p>
+
 ## **Connecting the Keyboard**
 The keyboard was connected using this adapter found on amazon. However let it be noted that this is not required as one could cut the cable and obtain each individual pin connection.  
-![](https://m.media-amazon.com/images/I/61kXRyUlNFL._SX522_.jpg)
+<p align="center">
+<img src="https://m.media-amazon.com/images/I/61kXRyUlNFL._SX522_.jpg" alt="drawing" width="300" height="300"/>
+</p>
+
 ## **Interrupt Pin Variables**
 
 * PCICR |= (1 << PCIE1);    // Enable PCIE1 (Pin Change Interrupt Enable 1)
