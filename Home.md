@@ -7,7 +7,7 @@ The figure above shows the 11 bits transmitted from the keyboard on each keypres
 
 ## **Specifics**
 In this project a DELL PS/2 US 104-Key was used to interface with.  
-**NOTE** Using a different PS/2 keyboard might produce different values on the arduino from this one.  
+**NOTE** Using a different PS/2 keyboard might produce different binary values from this one depending on the year and model and might not function correctly with this program.  
 <p align="center">
 <img src="https://i.ebayimg.com/images/g/j7oAAOSwDNdV3M7-/s-l1200.webp" alt="drawing" width="500" height="350"/>
 </p>
