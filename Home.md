@@ -16,8 +16,8 @@ In this project a DELL PS/2 US 104-Key was used to interface with.
 The keyboard was connected to the Arduino using this adapter a PS/2 to USB -> USB to wires adapter,  found on amazon. However let it be noted that this is not required as one could cut the cable and obtain each individual pin connection.  Connecting the red wire to 5V, the black wire to GND, and the green wire (Data Pin) to A3, and the white wire (Clock) to pin 4.  
 
 <p align="center">
-<img src="https://m.media-amazon.com/images/I/31PINs3wouS._SS142_.jpg" alt="drawing" width="300" height="300"/>
-<img src="https://m.media-amazon.com/images/I/61kXRyUlNFL._SX522_.jpg" alt="drawing" width="300" height="300"/>
+<img src="https://m.media-amazon.com/images/I/31PINs3wouS._SS142_.jpg" alt="drawing" width="200" height="200"/>
+<img src="https://m.media-amazon.com/images/I/61kXRyUlNFL._SX522_.jpg" alt="drawing" width="200" height="200"/>
 </p>
 
 ## **Interrupt Pin Variables**
